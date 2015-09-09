@@ -1,7 +1,7 @@
 This is the list of all releases:
 
 * [1.2.0](../releases/tag/1.2.0)
-    * Contracts for ODataEndpoints with version support **note** this is a breaking interface change!
+    * Contracts for ODataEndpoints with version support **note** this is a [breaking interface change](realease-1.2.0)!
     * HttpApplication events
     * Json helpers
     * Logging helpers
