@@ -12,7 +12,7 @@ This is the list of all releases:
     * HttpRequestMessage extensions added
 * [1.0.4](../releases/tag/1.0.4)
     * NuGet package creation adjusted to only deliver dll in package
-* [1.0.3](../releases/tag/1.0.3)
+* [1.0.3](../releases/tag/v1.0.3)
     * Namespace adjusted to avoid namespace overlap
 * [1.0.2](../releases/tag/1.0.2)
     * Assembly name adjusted
